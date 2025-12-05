@@ -1,0 +1,5 @@
+{
+  "name": "AI Interviewer: The 'Skill-Match' Platform",
+  "description": "An AI-powered platform to automate the initial screening phase of recruitment. It converts job descriptions into conversational video interview bots and provides structured evaluation reports.",
+  "requestFramePermissions": []
+}
